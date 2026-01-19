@@ -11,6 +11,7 @@ public class SearchPage {
         return Browser.driver.findElement(By.xpath("//*[@id=\"breadcrumbs\"]"));
     }
 
+
     public List<WebElement> itemList(){
         return Browser.driver.findElements(By.xpath("//*[@id=\"main\"]/ul/li"));
     }
